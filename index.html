@@ -366,7 +366,7 @@
       <div class="figure-box">
         <img src="./assets/Picture1.png" alt="Overview of the proposed hierarchical framework">
         <div class="caption">
-          <strong>Framework Architecture:</strong> At each step <em>k</em> &lt; <em>K</em><sub>max</sub>, overhead visual feedback provides the normalized occupancy field &rho;<sub><em>k</em></sub>, target SDF <em>d</em><sub>S</sub>, and robot poses <strong>q</strong><sub><em>i</em></sub> for direction-guided adaptive Voronoi partitioning and regional workload balancing <em>W</em><sub><em>i</em></sub>. Nominal commands <em>U</em><sub><em>k</em></sub><sup>nom</sup> are then filtered via load-prioritized sequential CBFs based on forward corridor occupancy <em>M</em><sub><em>i</em></sub><sup>corr</sup> to produce safe joint commands <em>U</em><sub><em>k</em></sub><sup>safe</sup>.
+          <strong>Overview of the proposed hierarchical framework. </strong> Overhead visual input (top left) drives direction-guided assignment (bottom left) through SDF-vacancy matching, workload updates, and directional Voronoi partitioning. The control layer (right) regulates nominal pushing via load-prioritized asymmetric yielding and a sequential CBF safety filter to form the target shape (top middle).
         </div>
       </div>
 
